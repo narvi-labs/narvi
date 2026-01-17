@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <title>Tauri + Vue + Typescript</title>
+    <script>
+      // Apply dark mode immediately to prevent flash of light mode
+      // This script must run synchronously before any rendering
+      (function() {
+        const storageKey = "vite-ui-theme";
+        const storedTheme = localStorage.getItem(storageKey) || "dark";
+        const root = document.documentElement;
+        
+        // Remove any existing theme classes
+        root.classList.remove("light", "dark");
+        
+        if (storedTheme === "system") {
+          const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          root.classList.add(systemTheme);
+        } else {
+          root.classList.add(storedTheme);
+        }
+      })();
+    </script>
+    <style>
+      /* Prevent flash by setting dark background immediately */
+      html {
+        background-color: oklch(0.145 0 0);
+        color-scheme: dark;
+      }
+      html.light {
+        background-color: oklch(1 0 0);
+        color-scheme: light;
+      }
+      body {
+        background-color: inherit;
+        margin: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
