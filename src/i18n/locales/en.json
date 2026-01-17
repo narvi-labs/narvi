@@ -1,0 +1,38 @@
+{
+  "common": {
+    "title": "Quori",
+    "search": "Search...",
+    "back": "Back",
+    "settings": "Settings",
+    "services": "Services",
+    "requests": "Requests",
+    "dashboard": "Dashboard",
+    "noServicesYet": "No services yet",
+    "createFirstService": "Create your first service to get started.",
+    "endpoints": "endpoints",
+    "endpoint": "endpoint",
+    "addEndpoint": "Add Endpoint",
+    "loading": "Loading...",
+    "error": "Error",
+    "loadingWorkspace": "Loading workspace...",
+    "theme": "Theme",
+    "chooseTheme": "Choose your preferred theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "titleBar": {
+    "toggleTheme": "Toggle theme"
+  },
+  "sidebar": {
+    "home": "Home",
+    "services": "Services",
+    "requests": "Requests",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to Quori. Get started by creating a service."
+  }
+}
+
